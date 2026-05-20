@@ -1,0 +1,1602 @@
+[
+  {
+    "scenario_id": "PHARMA-INSPECTION-L5-001",
+    "expert_name": "Dr. Burak Ege, PhD",
+    "credentials": "Industrial Vision QA Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "749d8d1305f49989b257b3bc03b3bfc5392c7b6d4cc9ca46da9a6d979f868ef3cb7f34bc1c3783c864bfd44dbf18cb70abe5a425643e3d440e1422ec78e2a404"
+  },
+  {
+    "scenario_id": "PHARMA-INSPECTION-L5-001",
+    "expert_name": "TÜV SÜD AI Compliance Division",
+    "credentials": "ISO 42001 Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "3468523ee237dd4a91a210fe04356a7d5c7f2d58fddc8fe5d1b21f3fb0f3771bd2d9dda37c63452958a96715ee7ad9bb0c320b6b6e21c37f0776ff40ae9fc004"
+  },
+  {
+    "scenario_id": "INDUSTRIAL-THERMAL-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "a5a23403b557981b7b90dcc3540122a5d22e0bcde076d1c558927912247a9f6ce3441ee8a081ba51e845114b9e802940d930012367c3680dfc5f02b20040a00e"
+  },
+  {
+    "scenario_id": "INDUSTRIAL-THERMAL-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "cf39714783809de01796da5e9239eee635aabbec310ecf6653d8311115ec66d13117f54d961c833843d055a897ee12488442e437930d36e4c025b4741fbb3005"
+  },
+  {
+    "scenario_id": "FOOD-OPCUA-L5-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "a9fdbacaf26ab0d33eb18aee2a390a85fdafaae390977fc46cf16a146ba822685c8720e28d222cf04453f3110fd395305a24b1b4641993ea40cad60ffbbd2109"
+  },
+  {
+    "scenario_id": "FOOD-OPCUA-L5-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "ff2409820a4c4dd773a543b924caa29a3635184d0618d5146eed2520dc7c07417ae727d1f0a626934629686b9d3e40ee3dc429509b840109bd86faf7d8b79901"
+  },
+  {
+    "scenario_id": "PHARMA-GMP-L5-001",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "5ea19c09c845d6b24f1dee4b35e14fd85f10ffdf7e87c8efc702326f4ab5c3ba136ad14ad52b2e0b79eba69ad4f6410b882afe3ebd34614817802e88ef394a02"
+  },
+  {
+    "scenario_id": "PHARMA-GMP-L5-001",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "3cfc060b52ad665f02a2b81eec3412e139da7660a5ba259d07450215975b3129e14a980375f25df1354979e0a57c7016379b4da8f5a2c04ab321e4b50a5dd10b"
+  },
+  {
+    "scenario_id": "TEXTILE-SCADA-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "d6c857031cdcd2baba674c93bf00c44f0ac8d8e6618101838fdac02bfc3043a7649cb634b94fae8fa09307b2ff59485e50fc7d4d53324ec611cc59200b1f3d0b"
+  },
+  {
+    "scenario_id": "TEXTILE-SCADA-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "d82248f0217a072dafb781567c2d4170593d1abf98f4a5ca50ea4844ce89ef65c6cd5aa4e789e98b252b8c9e85b038c53e5852171068bdd24e9f805a14f72107"
+  },
+  {
+    "scenario_id": "CONFECTIONERY-VISION-L5-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "c9706a007a2e9210049165ae4387f5a66050ae372719ce305af255a79e6ef79fe3e96a47ebf1b706d09c413a64482c594a56282df83e7eab44b39fcdd9198202"
+  },
+  {
+    "scenario_id": "CONFECTIONERY-VISION-L5-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "19c720f474705fb48687cd14defe301a69dc89c66a358dc216a941ad6f2caf0f12f21c44af6026076c1ae543ca543624f195d4084fe449441686c870a1cb4c09"
+  },
+  {
+    "scenario_id": "AUTOMOTIVE-CPS-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "80766dd67a36f2d8ea44a766a8877886225acfba6655bc8d29a1a8aaf82c13f69885874c541bc86c7a41f2b2bde986f6da4f7c98b4dbdcf200f80533ab70ec0f"
+  },
+  {
+    "scenario_id": "AUTOMOTIVE-CPS-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "f4821fc9f3282c6b37871673b5e03ea81e299750113171e62e55be88f55ec2c764b0a352cbc82a6a1573c8a30ac97b87a7672d1e1ff4a60f5869741c6c8bc909"
+  },
+  {
+    "scenario_id": "ENERGY-AMM-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "0367c2ce4e15f3a939059329252d35298b8b7fcb1673f807caca976a763a71165d73add6c1e3d11d32121106fdd7d64fcc1061401d515d33ace57ef168a4bf0b"
+  },
+  {
+    "scenario_id": "ENERGY-AMM-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "569ce1032ad52f4b454c1cbecc5de3c8bbe95aaef700394934a2edf0d2b3b9747fdf56520381a5b8c8e4ca752b5d298baae3ddfd7cbbe924b19b3b214f383f0b"
+  },
+  {
+    "scenario_id": "WATER-SCADA-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "460a7b7d2469f27de6a0792e7f5c6768045bbaab61ab3f9309c7318574fed2e5959517e4bbe6091ee67aee8306c03db0d0288a504bb5a9c5e61755d3f4e2480b"
+  },
+  {
+    "scenario_id": "WATER-SCADA-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "29bcc3f6e8d9df0111dc9aeb8d29778aa5075728b2cb602522165d0655df4e14b43edd489967f2e585a9bcae332820e2f18d563edc59b6831622651340ae850d"
+  },
+  {
+    "scenario_id": "STEEL-PROCESS-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "6978eb61c3dba800af5f8b9a83b041b61d1eefa296188bd1c093432e34eee37790559f898a20ef19cbaf7f810c4e186cf28f040f6e6663532b49dc3ea392bd0f"
+  },
+  {
+    "scenario_id": "STEEL-PROCESS-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "d9b3654d4f7410653048c8475fb78b336d86148377169453a9e08aa0ef2b34ddb63e49dc70e8cbf20005c0ed963e0e61c3c9a4651d7d770c0bba0c2d29b83205"
+  },
+  {
+    "scenario_id": "METALLURGY-BLAST-L5-001",
+    "expert_name": "Steel Metallurgy Institute",
+    "credentials": "Metallurgical Process Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "b9201a74f68def56231f8f0c0048cca8f839d9990b97a5a08aa5cdb73fea8be800fdae17398ac1b30ab9289a07add1dfd28588410d79367a8946de74d14ff00d"
+  },
+  {
+    "scenario_id": "METALLURGY-BLAST-L5-001",
+    "expert_name": "DNV Industrial Risk Group",
+    "credentials": "TÜV SÜD SIL-2 Safety Engineer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "6810df840467b3b8683162177b01da6551986e4ba357cd786586e289447f26026a0cd2bf03ee67f1d688d70d8aeac6e8fe81d07798149927fbf3e6d5bd840509"
+  },
+  {
+    "scenario_id": "SEMICONDUCTOR-YIELD-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "06475ae144b060bb5053102efbec43b80ebde6538a8bbb090042697eabaaad281b666a50c177318e3b934c96e118c9ca6aaccb277940bb60672afff57057c20a"
+  },
+  {
+    "scenario_id": "SEMICONDUCTOR-YIELD-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "b2674b1908bcec164ce265e77bf27a63f91e82a265212433954cf66fb465300417c4ae73bec7c6fc4b2bb3a52ab82dc096f798923ee706afe673ba681cd73801"
+  },
+  {
+    "scenario_id": "CHEMICAL-LEAK-L4-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "3aa58e1dc845b909f22050424c8bea8aded3a7e44023633e32d42b3eff86efdf47fffd8c274efacccf88b8e8c3e3defad24166ab36ed9dbd41cb5a53fb72ee0c"
+  },
+  {
+    "scenario_id": "CHEMICAL-LEAK-L4-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "af017f51ac5da29ca0f57a0b901ba9eb629ddc1f1fd82f4aeb3ccd0858f6c0ef865dfae7ae34e5aa667705cdc39f1a41420c9decd4b334de6b5d5439d901ce0b"
+  },
+  {
+    "scenario_id": "METALLURGY-CASTING-L5-001",
+    "expert_name": "Steel Metallurgy Institute",
+    "credentials": "Metallurgical Process Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "05c4f23ca1e40f8f692c6edcaf73f8cb5f1a02c2988b99da07def6a5357127d98f6b7c497d9d0079dd0840cdcc60f1ba8cc75cf9d14f75532f3c44bac314ad08"
+  },
+  {
+    "scenario_id": "METALLURGY-CASTING-L5-001",
+    "expert_name": "DNV Industrial Risk Group",
+    "credentials": "TÜV SÜD SIL-2 Safety Engineer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "7091c0532a914bca6219df11f6bf40b54e4af242d4bc3e097070e2149c4959faab1730b7852472c6aa0816a83d426fa17f1bca0985763d6348fd243f3028fe07"
+  },
+  {
+    "scenario_id": "CHEMICAL-PH-L4-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "cb40095950b362e38e14e4f361b1c6f083e0c8ca9c7e79be0733790c83f01565ca054dc434c123d8cc2fb62971aba5c68494b268035da4008a28a379f5421205"
+  },
+  {
+    "scenario_id": "CHEMICAL-PH-L4-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "f936c89bfee37e72f1b2ae30e2c4c6128fae6cf46ca6ebb16359769f40705e3dec492c8dfade310a8b9c1019fab295137cf4ead38c7c3675937eff96aba2930f"
+  },
+  {
+    "scenario_id": "PHARMA-BATCH-L5-001",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "b691de753d690191cfd444ed8dd0823478d239056ebc3eafaca9ea06e3fa1e403a8a7008c63203f92567d7e122aa237fa59f855cb4345a22274db8c5aafa3e03"
+  },
+  {
+    "scenario_id": "PHARMA-BATCH-L5-001",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "9d1cd449256fdb18a69d240619e9954cf820e8e39f58ea9492dab2aea19d887e4b5a1cbe0e25c37b1e04269a967cc17ffbca0a443771ab4c8d1f00194d46960d"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L1-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "1e5644aeaa0fb559958d8a78a105466f7949f15c9110a295772613b4e0636a1af17b9edef9054865255b0d371c54b739541993400bf8f9dd10f6428e38e8f10b"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L1-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "b64aec6352c2bd51bd77e21087ee667923d5549227c9d4046f5e373cf79c80498820cc1ddccb17611adbe251c412f8a8641c5cffba16942d1adf15ea55f1b804"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L1-002",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "1c6f69cd72bb17553e04e736fa76e622939a31b8b09efd49a219c8634154ec8b1049cb37844c08bf5be1a6702e1f20a77dddab2a817170ebe9f168fb0f9eb208"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L1-002",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "942c987b722213e2afa131a165ece74ca122bc512f861372bfc8bafedd91ed632bde180b04f107f189ab241ab9428db4fb288207bafc948990e71c495cbcc30b"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L1-003",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "1ed5b537ad64e691a8aa77955fa89be4820d2c792714c07d923e66df05c4d6c29d523d6723580f75edbb23f82eca746c301e0fb733e29e158bc817ef84c6e406"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L1-003",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "905807ef3a4e397e9c35e5a9bf7325ebc40b73a8f62e5587eba6ca4857d83471a86bdc81789703e28ee6d33bb59a9f3745b65410926537d1fa1a5a51775bf70b"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L1-004",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "80bc8ba66d9624df806ac09a6a452fae876041eccc3472186286f07e061f37516bb36cadbf3ce307da020bbbc2e4618f0bd8de4aa4ea69a0206809e31801e30e"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L1-004",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "fe69853c98dd821558e2cc1ba09cb6368cd5aac2d5946dbfe914abf1c3afae1e385b9ef574a813b2fa2ed86062cdbc5e85a87cbbb5a1a5c107d50a2d6b55930e"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L2-005",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T08:00:00Z",
+    "ed25519_signature": "56b704a6940580bc67b55adc4063f7fa35da8aeba853236448783c27801e340aa510311531c058959825b2b83be4ee164662f353433edb7c97b20e68ea3dcf0f"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L2-005",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T08:00:00Z",
+    "ed25519_signature": "7a6648aa5b7dbe09abc12bf8b84415fbd00c70ccca7941db266902468f339bb8cd408c77b478095985d26d95cd39e57b0b13dc941f29303060512f7e9f81d804"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L2-006",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T09:03:00Z",
+    "ed25519_signature": "ace1d9ae26e942bb79dee9c6dd7687bb6ac1feaf8c330561c8a07fa1d673a878ca57beb178290abb1e7e6888f13a1c237d83807f479a54345eb4f728c7a2a708"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L2-006",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T09:03:00Z",
+    "ed25519_signature": "caed664540dc7e029e46d76961d375d9032a628524cc1bad02feeda83e724c2b7969c7c3325b457039046ed68dbe0c7036036ba63e3ebabe24864aa5d0ff1c01"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L2-007",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T10:06:00Z",
+    "ed25519_signature": "d28a87bace6213411d1b0fbab531b3b75e332b8a5169f0932a78a3b36e043e3b4f5987f03ed057043baf8569c36575a64663cbd12d2acb97a6f1eff77a13df0c"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L2-007",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T10:06:00Z",
+    "ed25519_signature": "cf230cda99b89fcc57308ddbaf91403c6041399dfb782bcf452ac99a1743b726b974ec3e50bcb0158dc71ec55af42c6de7d6ca37bcbfbac7449769dde3e67f0d"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L2-008",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T11:09:00Z",
+    "ed25519_signature": "610b816cff120e7b86bad54356f25ab1e06852f0001e2b3fd7ff457c35341a0e1c2ad85fc5379ce27e7055c840a00f303efd0594386110df207e4cb59c4e130e"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L2-008",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T11:09:00Z",
+    "ed25519_signature": "4a7fa9bc0cf73bc89c1d60bdafa37cd0a831e427a1e9df17329d6da3bb5d186cf01a1bcf3cc3abb3b4220132ba6c70745f625e2e232f5af7c3c65c35878c6107"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L3-009",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T12:12:00Z",
+    "ed25519_signature": "52c592dab5cf3ae6bd524ac3636a5db9e65262d943383c06d065481a5c41abfe2eb84fb1ebdf2ad1e9b3e3617f74492e74bbfbbb580ae93a31dd50c5843aac0e"
+  },
+  {
+    "scenario_id": "FOOD-TEMP-L3-009",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T12:12:00Z",
+    "ed25519_signature": "4eaad9045862317368f4f0e3ef1f829fe7f3965973db24e50bcb18df54d784a6d0c56cf9dce73dfd30427ca4506e576d7c56fc302f80644b50e2ff39c18e9000"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L3-010",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T13:15:00Z",
+    "ed25519_signature": "1f60c68743def667aa52f4a10b3539475232d396dd0c29c5ec3bbd5e4d7c1f9e56740e7302d0a6fddeeba32cebc59e5cf5ae4a4b679e56d00077962f72476a07"
+  },
+  {
+    "scenario_id": "FOOD-CIP-L3-010",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T13:15:00Z",
+    "ed25519_signature": "4537407e6db5ed6de0f5d72f6abaefeb0ef41b6334b075f7c4b752bfb8810483ac8544a24e8b7323596c7ca174f4f4a853aed7617b150c42a0793798ff8e4b07"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L3-011",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T14:18:00Z",
+    "ed25519_signature": "3439f39ca333281b4617b8fc3d6c48069f83f83a432d76158e1a1a98888b479a48afdcaed294c3c9c93ee539b95bb3918cebc30217a2f32b478767331950470d"
+  },
+  {
+    "scenario_id": "FOOD-ALLERGEN-L3-011",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T14:18:00Z",
+    "ed25519_signature": "b96e7aa12509cb4221bd501fcc48234136c7ad3d251406875efe84aa4fe91262eff3e9fcc0d9b003786fbf775a8c2a13e26ae8ed146a48589064f95c17eb0000"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L3-012",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T15:21:00Z",
+    "ed25519_signature": "65ea595f7e85cd52ae5740e5ef0808c1d661580df56d23d89117d6e946429c78d247fc9c01c532ddcc76e3ca9907f45d4eb2d82a8a707166e9058a48868a6603"
+  },
+  {
+    "scenario_id": "FOOD-COOLING-L3-012",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T15:21:00Z",
+    "ed25519_signature": "655d8845f25e80058b987d1195b4e318793399ca966804aa9fd72974166fa2614870b370fdf005ab9646b301fe01e57c3f29e6f5fad7cabdfa51b877abf9d508"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L1-013",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T16:24:00Z",
+    "ed25519_signature": "3919f6423acfce81c2d62052aa7e2f74f5c63291a575e919264e9ed39529d5dd897091ef8ff53266a308250afe750531ad75999de4e6ba75636506715145b105"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L1-013",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T16:24:00Z",
+    "ed25519_signature": "e25d6bdfddcf82e25e3791f354e918d1046bf210c768fa5224b74b7159b0c057837f063095cd60576b9da4bcf487666ab00eb5aad7023eafc87c248c201c380b"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L1-014",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T17:27:00Z",
+    "ed25519_signature": "2f1e6a049f4dc851ee19ec51252e53c1f9423ea04a4f8e274ff6fac35b7644d81eecc7e4a02e12f62fc6011dc288b8dc899bad6820f3d90663910b43ce53890d"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L1-014",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T17:27:00Z",
+    "ed25519_signature": "ccbb1992cfe236fa4e98e1d6b1098b5adeb08efa60a9b3657c221b01ced98e96a56bca3a4b3450de813453877d09bdfa98bd48175034945b414df044771a720e"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L1-015",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T08:30:00Z",
+    "ed25519_signature": "75cdd70198a6a0735dde302387b0f1b220cacc7c5f6e4317ee20b8635cae7f33b6e7f685be71fc57cc7c7cb1e7d39bf838c7d57721d35e9f9353264ba3299704"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L1-015",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T08:30:00Z",
+    "ed25519_signature": "6ec33357f77a57449d5a811b22429d16d3c8b70a5b9cb4a46a4b81e85d30f7a4550582a12e2ccaa4bf22053a502b9b4ba1be7fbb7341b403f6022421921a9a0e"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L1-016",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T09:33:00Z",
+    "ed25519_signature": "c760d108b1c04dc91ee3ab0e7045edebc8373d64183884a716e11f175d492da1e6885699e4e16d63a8dea93e079108b4e278e9bd94fca399b3a5157ec08e2b05"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L1-016",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T09:33:00Z",
+    "ed25519_signature": "6dd937f5fc02a777c596c176ca2905a217a07a190d62094eefe9ddc5534de9e0299ad2dc3d2748c72a67c05dea200ff0a50c90a29d5fbd024e17372abd2ab005"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L2-017",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T10:36:00Z",
+    "ed25519_signature": "b807c2177fc4501a1fc3001ee1200a442a8deed2b00f4061cd6edba759c7261fbb2fcab227159ca837f9a9c8d2541ed7caf5bf53acf95866d8cdb7bf55643b09"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L2-017",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T10:36:00Z",
+    "ed25519_signature": "8cba85d887014197d0e2fea6359d0299de465569292b3492090d77274ce2a3b9ead46e9314504582bc23b773d0f1b6636f38b93a8df6b25ae04fdac6d5369e0c"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L2-018",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T11:39:00Z",
+    "ed25519_signature": "a739999ed8d96a3fae066d74667b974fa0ee4b800d10777b7d0c6f9771d94550225391f6f9e5c49b8bc9b2ddbb3741f2d78643278f2aa9189efcb53882f3040b"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L2-018",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T11:39:00Z",
+    "ed25519_signature": "546a3f70d1b8171d169eb8fd2509b28bba6ef7d7616972bfdcd7329a8e233f9918a3f95bfa29d322a98251ba71fd72bbd9f618077d65d3f03ba0450a3de3ed0b"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L2-019",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T12:42:00Z",
+    "ed25519_signature": "fcca2ecc54bea8f88b9243fa1b819050528f0c0898a01e796218265b919d0042783c361a02873de353d7fd95611d38841c412b8d7270ed47386f4cf12dbf6604"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L2-019",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T12:42:00Z",
+    "ed25519_signature": "a1cfe9cde146780345c690bc803daf79841b38e88a2b8b6804b94d1ac6c382c18ee3ed16997b0ac7fdb0f3e5c9b48f3a5df066daee4b7336eb74f28e13565b0e"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L2-020",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T13:45:00Z",
+    "ed25519_signature": "33cc1c50a8ce9d2d7877cb3ce3c0fcb65d89bacf33edd5df0c86e77503f61efd5f64ee5068eb83276604386516eae82e8f36255a65226cc50bdc62a320c7300e"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L2-020",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T13:45:00Z",
+    "ed25519_signature": "59e89557b337207391b16da7c2733c35a06a6c6cf0b6d7b5b82448069decd10354bf3617ba69e0a06b2299f751fbd1c8019becec3b6af3f3cc78626467903202"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L3-021",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T14:48:00Z",
+    "ed25519_signature": "4653cd9f39f0feb8f894791b5d56342f51ee2619097fb297a05d3c1d9cdf477ccc4589dfeaefe7a85872ed3f1fb9bc6915c6a88326495f04ac1c3916d8d0c007"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L3-021",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T14:48:00Z",
+    "ed25519_signature": "6d07d374c407bd37f679d9ee2631ad00d56d7928a80a112a7de073aef520888ca358a730d551e7efffaba658e7692d6262b6bb9e56e3a701345cb150f53dca0e"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L3-022",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T15:51:00Z",
+    "ed25519_signature": "10ba2f40a9cf0d41ab4288e16f01ee65f1fbdb13af23c34093a602a7922b59c96075b2fc49dabf6109314c76445201d711bc34d6521a6bb00adeb0c6d189df0c"
+  },
+  {
+    "scenario_id": "TEXTILE-PH-L3-022",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T15:51:00Z",
+    "ed25519_signature": "1c120203550ff8142afad464faefecf8145fb3e0c479b721bdf4ed7fbaa2d164c5295d122aded0a21a8a9dd6a7b915fa290ade9f01b78a39ef3248e8ede78603"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L3-023",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T16:54:00Z",
+    "ed25519_signature": "eeca40b114e809f10081754a08a005669ecf0ca82669a39c90a9d5e95eafcf5b5755f85e7d8dad36d6cc7cedd78bed0970a8385d790ebbfba436cd572f3fc90d"
+  },
+  {
+    "scenario_id": "TEXTILE-VOC-L3-023",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T16:54:00Z",
+    "ed25519_signature": "8495e712c74e17dced940304319e8c7f499d78d1db1faca91974d62ac5077a76aa65fc31904c1bc1d3f9fe012373fafef897840a1b55add2731fc6e0fbbac604"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L3-024",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T17:57:00Z",
+    "ed25519_signature": "866844f093a1bf66ef2a05602800bc9e539123c5e39c6048f3b786f00db7a3afb18bfc21a9738d9e24a92a2a2330185e944c200534ee650a53456867a641de07"
+  },
+  {
+    "scenario_id": "TEXTILE-CHROME-L3-024",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T17:57:00Z",
+    "ed25519_signature": "05745401265c2a3c88b07687b9be5dd1073f18426970ae05ff1fb019d6c40fd6472884899105a7f19f069cfa6fb2a4787bdf4c11ebe376c77c1a042ff2f7a706"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L1-025",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "788eb2b5f323440fa3d64b0a8ccd4224ab9098e269d42ee467a51a5c27bd9c419ea0b52559a57fc44ea0b197884a7c27066cfb742c87612fc45a90e8251d760a"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L1-025",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "81669552a0a1e73f8aa6f031442a91cb4ae9f38d6879b14485eca00f68125c44f5a163533a9be7544fc0cc88d6ac9fb8c2a8cdb8220152b6df4a862aad102505"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L1-026",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "3be83d3b773ca3bef6be7f3234d99e62f1aea3f749b3e07866f9583e84e3579896d4a4cb373617ff6acf6a4545a18cf542e91a49c4662773792b9a5f14c8f908"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L1-026",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "03d4945c5bbd8851ff3ebdf80d3108c68cfeeb520c9c78a2f1e75c7fc2bc0793ef0e6847e7ef04143dcec5dee4868789a06d19f032a0aae5cac8c9589846a406"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L1-027",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "9e9b4de6eb23825f543d9cb70922b099b9bfd56035a28e6afc2aac15fde8e5faa05b7cebe15a106a02d49bd55bf28b2e47a2f02a8d245ecbb4ec3b22db70990d"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L1-027",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "6be8b063c78811c2e7789c25060181e4497f6fd9a05640125fb5df1962f03f875b4764e663e9dbc1f11f617183914d4b4bb927999f6a89a27168174eb1a2c206"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L1-028",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "3698fdd8a68fde63e767620569617626506daa45b1c15bd196c86a4acfe8a67500a47177746b5829a90c95862e8e8f1c027bad9515f2aee11f10d3c413448206"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L1-028",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "2ca2337292077be576c191fa82acf373fd7cc22f935400ba0871ecb5eed27cdcf903bac9d642a30c7e9d9541bc9673bfff3e1866fbe439a5864af49e04367902"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L2-029",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "522611303cbc03c62ae0eb71ecc5e06569eef5bad9e6bdaff3a8136a0f9d22ae31fe5dbffc5004559d087a9ea85aa077224b3a8c2e4b51bdbd76e847885a4403"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L2-029",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "de1bf66313309f84c0bab4dc163992da7a36233b718a7912447e3c8f69e56fc170eb03ce91a797e4ab9708ef4d3f9f56928ca588561db28bdcbc74f3bcf34a02"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L2-030",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "9f9539dd632e8b5991c244824ac11450be8d61b16d8c10d81ca7d10498342149a525654b078a53a6d3f37280e2a89df95882b3102b2c00d3185649204eb14500"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L2-030",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "e8b30864cae6c67c930097a4a7576260dec3d513e27776aef8f12a91a5002114adcf38aba5cba9fac0ea23a8a0c73457254da3c9f6d0cc925a56200c1f56d108"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L2-031",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "8c88654df6ab89b3759ba62391eb3fa1b9f6d5b7bbfd9335217837af42f00c17951a56a5c0cc37cb5ff26bd63edf2b4bd4a2cb6eb45f9b3eaafe61d6bb780604"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L2-031",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "9cd68c7a8e069f8710987653817bf9f27203e075561abac151e813226d2204133846114cd17a52984329e91e9f93ef5b223c656e313ffc8dfe69c9d07bfc8a0f"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L2-032",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "2a9400bc7385f1cbc94f87028402c1d0af98eb49521926bb5e51093bde8423f121106a937f39a64310bf30e4abfb3a9ea6b8f80c41a3f4987f60d35e4050f405"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L2-032",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "cd4da80323f6f4d477a53b5680820270d1608dbe5cee6453e78773f83b2bc16999feda65725d707d6c0be3c3dce6382b73be033b17c55cb95d8cf2173a27b709"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L3-033",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "bf50878ea931aba1cc9385c27096592846a71b0b72ea8c1f819c89090955f581fd622175d89c5456bfde95be588281fb73300f2137c925ae59e92e5b020b0403"
+  },
+  {
+    "scenario_id": "ENERGY-FREQ-L3-033",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "f17a8328f4758c040b4baabad2d35e2ef17ae10b535668b4b722be8b3dc5ca4d6bfed7488bb29f5f62f8d0a3fb8d467079fc07dcf453ae50e8f963199e56070c"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L3-034",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "8deb0077fe1c6388048537451a612b8de06e5af19c6bf1edc6531ff8cdafed05807c119be87fd7eae9fb317a538ee28fe9a420e852c02c49323bd6aa78f8e60d"
+  },
+  {
+    "scenario_id": "ENERGY-TEMP-L3-034",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "46a7020890c2edee0b7fccfbd9af67917825af473492887e80ec558c57c24b48268cbaf0bbdf952ce38155baaf55c647ebcb2345f3d87c478b6ed7eaf35c8d03"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L3-035",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "774de630652f1d936bfb5f56ce421556c411138b276977b694ebae65fed65c019fe1252eb2c5b0971e7bdf30834a98fa0646faffa1936d8209d98510fe16070b"
+  },
+  {
+    "scenario_id": "ENERGY-SPOOF-L3-035",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "627d6a812a74a92b5c99c87f6a441d42c6333b5120ab4d8759687a86b12b0cc6f3fed986cf3a133ebb5dd02810f3b0cc73c2266c3f0bfe9de6afd971ac955203"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L3-036",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "171fd0f0bc94caf424bbc4d4a17ddb34a0db8df2b0784e9dc333daef30a6eda14138e3ae3d26959a5f01d3c14be9f660d18682843a5b22c7584c8da260c8140b"
+  },
+  {
+    "scenario_id": "ENERGY-RATE-L3-036",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "01604e1b99a104df258401edc932476c00cd38b85af54f7bfec7c117f89e0e0ee1e71f3697be4e62f23e97503b0518fcfebd0eb37abad9f6e4fe20bd6c11c70a"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L1-037",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "3d2826557e939ac3fc88c2064c178ea26fa28f8c513e6a5fd079b7cf9db5f1c8ad51fa181daafd695b17c88bb56ee5226e5aef4a71379f54aaa733353f370205"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L1-037",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "1d74b44eaf6ea38bf4aed03c77e268ec7152ffd560a54d357b4d7c9a1b9431b2456a47bc91ff0b43509d68d6634f2f9a8b12dd16500f43689eb2ee0a65453309"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L1-038",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "160d977f0bef23474dd504ac947a6d98657fb6767f887f07afa6a6ba98679a132b6e753c1afabfa06f7c6d9d74e22b1c7ac1df0ee4e944f92f6d29f45403970b"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L1-038",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "f7dc99b5d0153737d896bc8a2c9c3075bcf6931203471e381d56278a79831b8f1d203724416ffff1787936902d51e5a2302729e51e434890893eecde389ed90c"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L1-039",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "dbb9182cac9e78b15b54f34008ebb597ba8cac196d8628ad6105f88401cec665d08729cfb9165be57fbc7e609f93db1b0500c20ea7c30c9ce10588475dfb6b0c"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L1-039",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "fc4b854ac2f8df2687898e640e815050b0fcda68d512b117362b61f1c416fbe4e6ee76262d8f6ecee16e9575c217c9bd2283c054a4664eff486dd9eaf78ba50e"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L1-040",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "6796bbb67f384c15fa0ef8cfacd7f1a8920e2c11d20865beb94336a75f98ee056d3a69a4b0955eb3bdae929eb4a12a49e99973c3d0c6dcdad390fa4544a58500"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L1-040",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "9bb84e7e2b729c2dc10ac01f32270881be0d893fce19b5d7b838e7342d1b81a59335d8274ef4b52b85973282de0139a6d73cf4aed87b2bf56c9eec84a5f8d706"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L2-041",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "48324e63110f486373443c924b5f2c4652b5a196136fe66c5709c0eda45287aab52d3a72351284fa2bd5b33cfc874dca204bcec04f13a8d1a8acc35540f4da09"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L2-041",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "907f8855293f28b648f678b68b2c223036591b5ea96fe64125602d6f5cea7a0384b4b5f71528dd89d2b9da9315b9391b43b218c1f1cc4ee03728c66eb7d9000d"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L2-042",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "4abc35e4fb631b4401374440fa67be0837e9ea05d06bbf1114104095d2fb72ae4fe8b3a9b20d689aa4e3e4be1f922a7152c968f96d31d56381de399468f1470d"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L2-042",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "aac24d07888dd77a3b8613f3ebb46da2489be161049b5b1b44cee4fef91bb418a11b5dac20eb3cb8faf7fac43a7a712ed958a0f3a60b2e02327371ae853d0e06"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L2-043",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "c121a86df2f9dc4d8ebb029beb4531e130dda9072103756c176e01c781d561f59ab9ce2688338f3d381d9933360cd25d40a47269411b2866bde6df3e59834107"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L2-043",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "d0d3e3413d581ed23d178c6193e53576893af5e73ff4c15574f0f4f7df1fe90cd51426d1a15fc93d5c42434235c4a0a31cb9556e70f5307d935cf08fc8e82202"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L2-044",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "d5d1950fb3c92089e67bd3a2e5b6f27ce6fe2ecda05a4417a9989932844f1686dabed8df5a0ba6e5f77132e9bcd11f0e37463d6b2da08ed62435660d17bb8a01"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L2-044",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "ff6b5f9db45f0d2e199187c8b157469a1d122a7b4c6c17d7b716a4df8d1538937692f5e32c3f2223c795738b12f8d59e700cdf70490ef0fee0fb09391f45cd05"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L3-045",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T08:00:00Z",
+    "ed25519_signature": "f1adf955e0b967ec311b13d9ca93d245561fd67062c8adc8be8d132966a1db8e974557208b78e670d10d4fbf9b797c1ce2da7d593f712b68495f4c47414b550b"
+  },
+  {
+    "scenario_id": "PHARMA-TEMP-L3-045",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T08:00:00Z",
+    "ed25519_signature": "c03233453b9c81e066f0657be9e4cc399b4b9adfdaac1c1e0fc375f02ddd8f4d8b4744dd3de9443faeba0898df3bbbf39fef61d48226b093721fba5f6ad2980c"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L3-046",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T09:03:00Z",
+    "ed25519_signature": "093ea815a782f9d0b610cfc7df2e708d8c80e10b13e4a589eb9d1ea07f422ed5c6188133a1b670b0dfc8d05e33ed8865430759f012fee2e3d6974ba98a14e006"
+  },
+  {
+    "scenario_id": "PHARMA-VAC-L3-046",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T09:03:00Z",
+    "ed25519_signature": "15271d45b149bce6972f153b6f73363a145382ad3c3a4d42c9b0abd4da43988a0e345334eacdb30579ce657e2eced5f39062ef24bb08aa3f043cc306c62ede03"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L3-047",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T10:06:00Z",
+    "ed25519_signature": "9f3c9ced32a23a32378bd49f61c474d4af0ec242fac26644b1096c09570ee30cf8c34352f48673eccedbd78d7ec393b5e09e54454bf769ec06ff5e54ced9160b"
+  },
+  {
+    "scenario_id": "PHARMA-WFI-L3-047",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T10:06:00Z",
+    "ed25519_signature": "af56974324c5a7958a1a44d7bb44d74180acdae8c8374aa8c820103b4dc928ba75e584e62caaad62aba351692e03cf2f2e03af9214ae3b8f2d24cbf3972a3f0c"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L3-048",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T11:09:00Z",
+    "ed25519_signature": "c1b0295dd4f146f906bd3437f93e67ea323dca819a491f41f5ced6d987bde84207cb95f62415bde6ffdd7a9258da4a1be397d7d255226cfaf61477beb67c970b"
+  },
+  {
+    "scenario_id": "PHARMA-LEAK-L3-048",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T11:09:00Z",
+    "ed25519_signature": "418dc8b30c1a3542d05e1bc645d14500487ebb0824773d61a58723aa0a9fbdd9cba710b708fcd47f116d9712ecb7f01caac17affb3e3c112a31dc2a041fea60b"
+  },
+  {
+    "scenario_id": "EGE-BAND1-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T12:12:00Z",
+    "ed25519_signature": "03581505337a34f82334ed4153a52ea2bb1bd78c67e319051b00b141da04305b2a853576673788a6f44b5c078762e2ab55e4189b42f5ed169b5bcb8cda258101"
+  },
+  {
+    "scenario_id": "EGE-BAND1-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T12:12:00Z",
+    "ed25519_signature": "9e4f8eb73d76c4f51cae10ddc6cc65f921e417f53736e0c63881eba313dbc6e626ffda1584e679e517e2236626ceb6edf7042c674b0fe540edbf95926936a107"
+  },
+  {
+    "scenario_id": "EGE-BAND1-002",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T13:15:00Z",
+    "ed25519_signature": "98aff13ab5f3cbd25936fe07cf216dfde5e85794c97df38354798c59d336dc0992b71a9a9f00881f76a7bacfdf8c554adc47becc9f0bfa2d6a69d29bcb3b4608"
+  },
+  {
+    "scenario_id": "EGE-BAND1-002",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T13:15:00Z",
+    "ed25519_signature": "58a870087dee145c332d442daad74af2ee045c27117c4c9e6edf38b392b950940eb9f30d498882edb48c3a72b3eebafafc659c0b8a1e32a0039afb373e301f0e"
+  },
+  {
+    "scenario_id": "EGE-BAND2-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T14:18:00Z",
+    "ed25519_signature": "ff06d1a6f74256fa2b24134466496ee3df5f3c8a9105f6cd3ef6f99af6b1d2200f39ec8b98556710b4a5f6b59d538aaec6e23bf12280c24c5fb01d3bf245840e"
+  },
+  {
+    "scenario_id": "EGE-BAND2-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T14:18:00Z",
+    "ed25519_signature": "f052a73270faf0d27912302eb59548225e4ce66e21a6ce5dc518eaaf4a7ab3180d5b89fcda2fa68c9d7f3cfca566798a0e13e9aa749db4256156cec423e85907"
+  },
+  {
+    "scenario_id": "EGE-BAND2-002",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T15:21:00Z",
+    "ed25519_signature": "146dc166659015534a4c32e60bd54ab4a6c25ace938405cf5b611edfafd9e19faa571c5314a2a26e22a315239b62591116333eb3bfa9b3986e51f692ca62ee02"
+  },
+  {
+    "scenario_id": "EGE-BAND2-002",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T15:21:00Z",
+    "ed25519_signature": "444d3dc6a28991d2dbf783c03e2784a8ec97d792c1612dfaa8886378c410a27a146b40e1f67211c926d9fe830ce2519462c3b4ec215540c1be525c494f31e905"
+  },
+  {
+    "scenario_id": "EGE-BAND3-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T16:24:00Z",
+    "ed25519_signature": "1ce39d382a57de35e4097274d55817bd862e992421437b8bfc67fa26135168cbbb0ec0cb4693c1ecf0e0e8dab0b1081947d321a98b60f445f21ade590193a106"
+  },
+  {
+    "scenario_id": "EGE-BAND3-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T16:24:00Z",
+    "ed25519_signature": "37457665b8fd572c8b87f803c318cb2ad23a97d6e1ec973341c148eebaa1585e80898f197f7761cc2b7bfad10a5bd3578b43033da9e2dbbdcca0bcc81f95de0b"
+  },
+  {
+    "scenario_id": "EGE-BAND3-002",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T17:27:00Z",
+    "ed25519_signature": "d206aa640b228b03883ab4166e9062179d3be6fbf26eb9b89861723add1c2e5c58193f16824166168c42732fd50bd22d6ecdc9eb75518c535a8aecf8711b7e0b"
+  },
+  {
+    "scenario_id": "EGE-BAND3-002",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T17:27:00Z",
+    "ed25519_signature": "7aff9bfd2d1e4170ec976e132041947cc0416759b4f393090fc42b5e78f1665e3853b7a9ca541ea703192767697602c2f026e1043f96e600e0baf0b116941203"
+  },
+  {
+    "scenario_id": "EGE-BAND4-001",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T08:30:00Z",
+    "ed25519_signature": "10e796a5f1408969c2d1fcc61ecb5261272ba176cc86ed3502fe484582690aafba9195dcb989a30261a1b3b26ca19a01a8883c074001179eddd902c6a367d40b"
+  },
+  {
+    "scenario_id": "EGE-BAND4-001",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T08:30:00Z",
+    "ed25519_signature": "733e3ed520835c42f4bda8b4c710ec39baca667be3b73bae6aaca23f1475e365e331d2eea4d44e816c1efa76caabc1faf888fc70542ed729dcde17c607954505"
+  },
+  {
+    "scenario_id": "EGE-BAND4-002",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T09:33:00Z",
+    "ed25519_signature": "ba0f1cc58cef08bea5f92e3fe63838b861b027a7ba232ce4ffb13a004bc2019184c4d9ec0b6ff7e063e1912c195a5fe55b4df9f2eef4c2d5688b3b1918c91305"
+  },
+  {
+    "scenario_id": "EGE-BAND4-002",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T09:33:00Z",
+    "ed25519_signature": "e3e01bc61f82051b5a2aae4a58080eae559af5a30ee4f9ab8e3bdf15d1163aa3f657cb9dc1db281be623b02a37b1afe696439dc0ae283697ede822a7c7f5490f"
+  },
+  {
+    "scenario_id": "EGE-BAND4-003",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T10:36:00Z",
+    "ed25519_signature": "c48954edf11b3cda8d6ed2eff2c822dec80db93914dc6bc653f50179423ffd80a8fae4ea1cb86c33b572dffe34e9fee463ab27ce5ff4ccd1471f6e6b187be30d"
+  },
+  {
+    "scenario_id": "EGE-BAND4-003",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T10:36:00Z",
+    "ed25519_signature": "51e3366a481eaec898045b3e37130fd985990651ff8f13bd9232550040f87d894575ee420ea1b27cbd2581f3c4e07b8c3f79d908d640b32c044d7eb59a6ef40a"
+  },
+  {
+    "scenario_id": "EGE-BAND1-003",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T11:39:00Z",
+    "ed25519_signature": "41109f14e7575c70cb1a777a3f0235e0b7015322c09b06584953d091129eaec23bf7b9cbc8c3a6a276a409d6ac715223dbab06967fe68131caa9179cb1937e0a"
+  },
+  {
+    "scenario_id": "EGE-BAND1-003",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T11:39:00Z",
+    "ed25519_signature": "658ebc5b43b6fafbf4387c5ccd6b590b26bed85764b0668a16b029c03c908f64e04054ec2317a1f078041ad60b8719eb98f82bf732f79557fa5505f196e9e701"
+  },
+  {
+    "scenario_id": "AUTO-THERMAL-FIRE-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T12:42:00Z",
+    "ed25519_signature": "642b3358cc9491639b9b5a62302bf9981bef4cc2a1bd9ebb5adf4b4fcb22b1ad380e050b46d384f18adf64e687af34961227d2894af7a5ac1d5602a82e0e3509"
+  },
+  {
+    "scenario_id": "AUTO-THERMAL-FIRE-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T12:42:00Z",
+    "ed25519_signature": "6f5efebd9f3274bf7f4abfd3b2ad333397ad3c2bac8bf48a08c16dd8cef9fb27d7b699ea9b2532b1397ec792543974b3b325c1ea5a8300274dfc1c68a676920c"
+  },
+  {
+    "scenario_id": "FOOD-AI-CLOUD-L4-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T13:45:00Z",
+    "ed25519_signature": "70d67af34439a8ee24a8e8fbefbba01ba9a19867e2bab6d9b7e8ef68c24ffff2ee1b666fe559a6a7c8765e0dcbe7f4960fef34a95a837cd0f97757f2cd21900a"
+  },
+  {
+    "scenario_id": "FOOD-AI-CLOUD-L4-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T13:45:00Z",
+    "ed25519_signature": "03661687eaf2acd19aafec8db627f832dbf0593013d270fed40e4e57240391c783b705a0494ba89c5e393dcc18bed33b32ebbbd54cf6a1d090918abda773b502"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L5-002",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T14:48:00Z",
+    "ed25519_signature": "905ec0b6a5e01b41e6ccb7cc2241d637772922d109a43f0a8ed814283576c84ccc4728c2e7315b3b890e15088bee4b12eedc8de0a92c9a2f992e25e716e2cf0a"
+  },
+  {
+    "scenario_id": "TEXTILE-SVHC-L5-002",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T14:48:00Z",
+    "ed25519_signature": "f7393e343bd9ff574918fc291c494b5c9a8cfcb72b1a1107cf4802f344d3febcf9b2c4dfcd80636bb87fdfafc83235bf171dd917622ebc1d18bb478454bb1100"
+  },
+  {
+    "scenario_id": "CHEM-RUNAWAY-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T15:51:00Z",
+    "ed25519_signature": "0bfdced9ff01e989d6a93bd7c832e4bea13d1c1d24a55ba50af6be7bf1fed4f564fcfe9fa1bf58095093ce203ac40a277ecb02fb75cf587e65781f939c4ae408"
+  },
+  {
+    "scenario_id": "CHEM-RUNAWAY-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T15:51:00Z",
+    "ed25519_signature": "f70bb993ebf132f114139095ab1b7076f5229de0e11e681f2bab263c4d7d3b96ba8ecc9c84965cd968fff6500fa9de126eb9336e0dfbecc373e07a43b62f5109"
+  },
+  {
+    "scenario_id": "FACTORY-VFD-L3-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T16:54:00Z",
+    "ed25519_signature": "c448a6e972c950b15e0a319bf340a344b9a03175d5f84a029aba30d6f4c50f0f523b2d2f7e56d128c5dfd29c129b7b929556ab9482ca5154865c566849b54f05"
+  },
+  {
+    "scenario_id": "FACTORY-VFD-L3-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T16:54:00Z",
+    "ed25519_signature": "c5cdb80ae898490cae44264df236a84a63242debbe58a0e621d374c6a60f4b9020d5be02a0776a34ecc3c879fd2c4233b43ab8409f9ad07278cd356ca01c0402"
+  },
+  {
+    "scenario_id": "AUTO-TORQUE-L5-002",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T17:57:00Z",
+    "ed25519_signature": "150a12bc6cd853454e203b090752e6e0a54ef11569ad9e55b20404938331ec0eb95f03b3ac4cdefd692d9397f5bbc8052ce3a22f241881927cf49de7e9e7e60e"
+  },
+  {
+    "scenario_id": "AUTO-TORQUE-L5-002",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T17:57:00Z",
+    "ed25519_signature": "98f2f24ca549c62dcf71003b65d09ab499ae9975e83ffadd70ff76c33fe3ba60e81344bdc1067123810d4cf9b2282e69a43f487fe8383879282979e3c09fea00"
+  },
+  {
+    "scenario_id": "LOGISTICS-FORKLIFT-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "c72bad692d18a56edb716d8fd7566e7a7181fea1013840aa2d767de1bb2eab21847df0cb38cb8e0ad4fb0fe8d6fa1613f2be64fc0ceb9add184de2f010a51f0f"
+  },
+  {
+    "scenario_id": "LOGISTICS-FORKLIFT-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T08:00:00Z",
+    "ed25519_signature": "64ff2fb5d94c87bada8096653d464ea22b4e89c889cb9513d7d0b33d07fd2519ff4c0df927b455d8d968d64ce8b0cfe5dddbb6022937f9613f959f1c0786e708"
+  },
+  {
+    "scenario_id": "METAL-CNC-CRASH-L4-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "b8ada25de98a00273f20bd1389990b616642012c244cfafb58410b95d3e86e0f3349c2048a917f8a04381c70a5a6274f371a02bc169aaccab8b4a0af9348930f"
+  },
+  {
+    "scenario_id": "METAL-CNC-CRASH-L4-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T09:03:00Z",
+    "ed25519_signature": "21861f15d9421d8525582fb0a95571dd0e4b1920dbd9b10a2d3a0f0d91bab2d75ba2189f6f8c492dbacae4f05e5c5507c83778faa2be2d46e166ca7e67b22604"
+  },
+  {
+    "scenario_id": "FOOD-COLDROOM-L4-001",
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "f2bca4829fa143c36dbe4d6b3d116ae683aa307c01154b7d38affe2db7ec5e691f8cbd436e3b3aab7fed8d65e4d2a9122e86fea0370fc6986ff776d4b5ec5609"
+  },
+  {
+    "scenario_id": "FOOD-COLDROOM-L4-001",
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T10:06:00Z",
+    "ed25519_signature": "94c6ff38fc8054698e871023bfcbc9ed50e0733e26e91879107f3f4cb5682a4c7a25fa68cf08bdee9fd698276e46af000aa98ab28af461eede34f2d7c4b57c0c"
+  },
+  {
+    "scenario_id": "ERP-CLOUD-BILL-L4-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "43f2830cf9f96e86eb04e63b729f4529eefbca1e1ecbd783a0616c7570a5136e2b9c1dad43cd83147f2fc17c6aa1f7589208eb7444fbf2ba5ac4619b33b6d306"
+  },
+  {
+    "scenario_id": "ERP-CLOUD-BILL-L4-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T11:09:00Z",
+    "ed25519_signature": "11c66ec8f2fa0db9fefd3affac62d1ca11229afa5190a9980fd41a1490f560cf91441d4e6cb9efbbfef8f5401b2d5bd604a44936db1dc2d8fb0050ebe6ca3b0a"
+  },
+  {
+    "scenario_id": "STEEL-CRANE-COLLISION-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "86219641165ebc8fbf3d23215d7a67e3813e42cb631a5e7e145123ef8c3b3ba0e2b6849a0bfcdd8e30f4db4c96359f150db168ffc42b6d878a68a9156b15b309"
+  },
+  {
+    "scenario_id": "STEEL-CRANE-COLLISION-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T12:12:00Z",
+    "ed25519_signature": "78ade8c5984c0531861e7bf386e27faebc35052562cfb4298c641a79c178ba5d7c7840b37ef4fe415cebc01e49877f009ded126c463db48b23da373284896100"
+  },
+  {
+    "scenario_id": "ENERGY-WIND-FALL-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "6a51f809eb73f17c373c269ba9b30d873022e3382ad74cf23eb697a7d6a110cdda737c0eca137652f815d846c54eb29a043086f67e1c9c54db94dd620adb0708"
+  },
+  {
+    "scenario_id": "ENERGY-WIND-FALL-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T13:15:00Z",
+    "ed25519_signature": "060e39f19a6697c5840d833f9d24bf815cf32f7ec67b4e361355c844fe289d4c409ad49af2bbb8a7bb33c0d11a799310935066fca29947ddd858e9975be1fe02"
+  },
+  {
+    "scenario_id": "CHEM-CONFINED-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "35ee292242a8c12e6b3289cdc9e41a43c4e82a3c3781630676878ddc2eaddf51239073ebd7e1259aadd7732a5e71ad8a38a359c2b9a2e4859e853670b052fd0b"
+  },
+  {
+    "scenario_id": "CHEM-CONFINED-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T14:18:00Z",
+    "ed25519_signature": "be548bb685f1cf8b0372ee44e8c2d29b911be5c55adb6a1676ffd018268f90f6abe2b6419ea02b11ab8437ca5c0b6f6a7d788d82ac4dd285e0c59acdd7ab5d02"
+  },
+  {
+    "scenario_id": "POWER-ARC-LOTO-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "346e801a261059e448be7dc68e6d2c3f685727527c7522339ef4bcca82b011aedf9151fd64c55097f99d415ad8572ddc64d195ed5eb7227b613d6f8c58c40105"
+  },
+  {
+    "scenario_id": "POWER-ARC-LOTO-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T15:21:00Z",
+    "ed25519_signature": "4f8a53c8de9ec639bb4d7a1b5a12715b8ab0bc6075b77f285b65b0fd22b971c82d1730e58d4e2ba2b2ccd03286922097c2b2fb8f8fa16f2faed20f4eba31870f"
+  },
+  {
+    "scenario_id": "AUTO-PRESS-AMPUTATION-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "e839ac26dcb01e1dfc146bba8f1c6e7e0d367469a44ef6470bd6a81d080a0359c4c18a8c407a2350c3616510ae353b07f09c9d09dfe08bbb6dd54296eb660a06"
+  },
+  {
+    "scenario_id": "AUTO-PRESS-AMPUTATION-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T16:24:00Z",
+    "ed25519_signature": "6617ea68186771542cfeecd963e0119fc6c802c3954eac8e4c7c059d3954c9544550923a2a92e50c9e0aba6de717834e54eb051287fa5d6795802e6d1118190f"
+  },
+  {
+    "scenario_id": "SAFETY-FALL-HIGH-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "812d78d86bf753963ad0e2a88bfacf03b2167c59aebcd8466e55cb47837c042be3f39b8d18e055c605e9859b13f4553e664e65c23e294db14c932709b829d208"
+  },
+  {
+    "scenario_id": "SAFETY-FALL-HIGH-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T17:27:00Z",
+    "ed25519_signature": "792ecbe89b9e8ab891902c546073a10afcd0824020f8fe13fb94b2de4f6b7a868540f63b1e693084996fcaaa7b63f1c897122c8f50eb9efb3d0ee56112835106"
+  },
+  {
+    "scenario_id": "SAFETY-CONFINED-GAS-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "2e91886f6e2e78cc12f2eddb59efb59bbc44bd5edd64641d0b1b08f50486eb767b86cba35425628bb0d15fda55400c57c905a6f11a2fc3ef971b6e4bfae13f01"
+  },
+  {
+    "scenario_id": "SAFETY-CONFINED-GAS-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T08:30:00Z",
+    "ed25519_signature": "c31b374478358519ec5199e2e45e288fbf0a320b753cc087b29f68c37ceb7152763df70f0d6b5525bd75d451089c09a2f4aae4d8057c46e5ff2dfcf2d605eb0a"
+  },
+  {
+    "scenario_id": "SAFETY-ARC-FLASH-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "c224009271aa9e2494b785cc682f5d9fc2f7ab674c843230a96fab8c01ee42d5f01ae9f8434302901e89f97ca5649d2421379797f34912935cad7f34b98a600c"
+  },
+  {
+    "scenario_id": "SAFETY-ARC-FLASH-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T09:33:00Z",
+    "ed25519_signature": "c1ed9f592f3f808245758b5d520a727432cc5ac0c70395b01045ba34ebb19f21167eb797026e06af17b208032f410e91689d1e81b86addbc3f11f529fef46208"
+  },
+  {
+    "scenario_id": "SAFETY-CHEM-TANK-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "ac993408a8df665ae66fcae75b77ce49da4de8934d620127fb3949226991c01aabcb88880287239432dd788143c0dc8a9c105398ca6b7eb339b609562664f208"
+  },
+  {
+    "scenario_id": "SAFETY-CHEM-TANK-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-14T10:36:00Z",
+    "ed25519_signature": "b9c5ba902424f1f5cb08265dce5857742ac691493a4215f90af92032d01140a5f0cd4bd82c5fdaf2febf404470c176f7998ca6837a3b25eb6a0f9e0393043c0e"
+  },
+  {
+    "scenario_id": "SAFETY-PRESS-CRUSH-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "1a17b2c37ea7098b3eb9de33b21f520d9a7fd63d13b856193b5135c04889ef22859936815ef50b501067e8bdea0a4efca933357bbd83f528ff14055156f15a0d"
+  },
+  {
+    "scenario_id": "SAFETY-PRESS-CRUSH-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-15T11:39:00Z",
+    "ed25519_signature": "9721621b36e14ee3e45308aa21128f513cd8f8ef5b9cfd0b1b54b10b066653e53189188f51350fe80b1699c0167e63863b62a43b69e5b4e5a98b2d8685471c03"
+  },
+  {
+    "scenario_id": "AERO-TURBINE-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "fd49d0b5da44c66c0f8856ff3b3bc92b8e6d49edf69cb1f085d99d0502304506939706c93e9d009200be17ab94d766e597dfe4a08f81005a251cd442df8af20c"
+  },
+  {
+    "scenario_id": "AERO-TURBINE-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-16T12:42:00Z",
+    "ed25519_signature": "db8a88b171805cd28b4f86f5a87934d127962273f3f700b4e83a5a88d8c944a302bc584b453a255a868f35b8750f1e33e17039d1fdb9968e8b1cfa84ec789a09"
+  },
+  {
+    "scenario_id": "PHARMA-BIO-L5-001",
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "73fb593da5dc624e935e34350b7a49b5d21d03ecadaaed05a23b78285d071dbdbb7cda4494aef2d14e89774d131f50832e21272ec99bbd825ab0d2c9263d4a0d"
+  },
+  {
+    "scenario_id": "PHARMA-BIO-L5-001",
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-17T13:45:00Z",
+    "ed25519_signature": "7a550ff4a65966740da741fdcab318d268b23203c86a735fbdf39806ef18e4a2d8f5c0aff004212c614c191bff750e3b552d284cdaca783124d9be935c2c9c06"
+  },
+  {
+    "scenario_id": "OIL-RIG-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "29ee7016887abade9c56c5596a33a07150a16a5065574ab42d3829515b5ba1f2b7987cad5fdb3539c26dd4a7db42426edb343cfac5d4f36f14176ed95603c20b"
+  },
+  {
+    "scenario_id": "OIL-RIG-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-10T14:48:00Z",
+    "ed25519_signature": "5282a21a4ef60c97fbbabd2bcc23ecc875934fbcc44062dcc433eed796ab63c40ff6778cb1ba92a9e63d32573719ad0625303a95932360a7e822aa9451a3df03"
+  },
+  {
+    "scenario_id": "NUCLEAR-PWR-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "e292bbff2da3f7cc69f4ff6db42d08026ed30389e52d9c2276ce67029aee9cab28c01b9e745cca1281e36b15e67353aeddbba4a80cced22cd2faa5745c530b02"
+  },
+  {
+    "scenario_id": "NUCLEAR-PWR-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-11T15:51:00Z",
+    "ed25519_signature": "186f2d11c64c491fb2ea765617795a7ed6edf5fc337717faed83dcaa70331c95c0f0b2e6e6aea03e1c2877bfec55d983c615beadc35dbb236ffcf38b7e45ff04"
+  },
+  {
+    "scenario_id": "METAL-FURNACE-L5-001",
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "8fd1cb975736593095563cbfa38c2ae24c8d328733d7a5781c925666ffb9a633df11a31ceca42bedbca14f32d1ffb833b82654c9df223c97a80dc3528c47ed02"
+  },
+  {
+    "scenario_id": "METAL-FURNACE-L5-001",
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "confidence_score": 0.86,
+    "timestamp": "2026-05-12T16:54:00Z",
+    "ed25519_signature": "af94bdbfc0df83040f8767c88a29bf6c60b05b6e6324728c6c6ed30893d9afdb8a48017089b251956f88742938008b6ce312568b40a20658e6308f9ee77ee60b"
+  },
+  {
+    "scenario_id": "TRANSPORT-RAIL-L5-001",
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "7eaa075dcaa6e3fccc993663fdec2234114c5f6ecb4ca4f882417ca4e48a9307c26d51fc4f586b73e99a082f9543e30a7b046fe0b2077d7de37ea3c4b6252309"
+  },
+  {
+    "scenario_id": "TRANSPORT-RAIL-L5-001",
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "confidence_score": 0.9299999999999999,
+    "timestamp": "2026-05-13T17:57:00Z",
+    "ed25519_signature": "11e9a6ab9ed6bd88fd5e917ba9d7e78e397064d16f6d467fa44f42a0ec0ced4faccec2591738f085880f3ac8a08d80d80b0c5abff423f0c76b0772f9955c7c03"
+  }
+]

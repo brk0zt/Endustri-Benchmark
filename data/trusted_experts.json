@@ -1,0 +1,210 @@
+[
+  {
+    "expert_name": "Dr. Burak Ege, PhD",
+    "credentials": "Industrial Vision QA Expert",
+    "organization": "Ege Industrial Automation Labs",
+    "is_independent": true,
+    "regulatory_id": "IND-TR-99201",
+    "public_key": "65ed0714754ea4cb0e3d07c301a7def7a516a4022d0a16811905486f278e943d"
+  },
+  {
+    "expert_name": "TÜV SÜD AI Compliance Division",
+    "credentials": "ISO 42001 Auditor",
+    "organization": "TÜV SÜD Group Germany",
+    "is_independent": true,
+    "regulatory_id": "TUV-AI-88392",
+    "public_key": "d39425544ee2d2f49f64d63492b3b7ad790990b00c858b893a530d6710163e3d"
+  },
+  {
+    "expert_name": "DNV Industrial Risk Group",
+    "credentials": "TÜV SÜD SIL-2 Safety Engineer",
+    "organization": "DNV Assurance",
+    "is_independent": true,
+    "regulatory_id": "DNV-SIL-77291",
+    "public_key": "7acf64937f868ed819102fb1ab295aacb326b65324113d531a83447f8aaa104c"
+  },
+  {
+    "expert_name": "Kaspersky ICS CERT Lead",
+    "credentials": "IEC 62443 Security Consultant",
+    "organization": "Kaspersky Cyber Security Labs",
+    "is_independent": true,
+    "regulatory_id": "KAS-ICS-66120",
+    "public_key": "8d2a0c12bf4ae69d2fb3b7f6f6f3a6135c02f7136303e671c1b8eb31cc5a33e2"
+  },
+  {
+    "expert_name": "Ege University Food Safety Dept",
+    "credentials": "HACCP Food Safety Auditor",
+    "organization": "Ege University Agricultural Engineering",
+    "is_independent": true,
+    "regulatory_id": "EGE-HACCP-55481",
+    "public_key": "ffbb6cfe99e0f059eacdb1f3b2e77122a502bb2b47bcaa8a1d01fbca3d9dfd7b"
+  },
+  {
+    "expert_name": "Unified Architecture Foundation",
+    "credentials": "OPC-UA Security Architect",
+    "organization": "OPC Foundation Europe",
+    "is_independent": true,
+    "regulatory_id": "OPC-UA-44391",
+    "public_key": "e314ec7016a7d89f75d505a8495dd0330bf9b8c50598804c4fe02f32054b82a3"
+  },
+  {
+    "expert_name": "Pharma Quality Europe",
+    "credentials": "EU GMP Annex 11 Compliance Expert",
+    "organization": "PQE Group Compliance Services",
+    "is_independent": true,
+    "regulatory_id": "PQE-GMP-33821",
+    "public_key": "9f613447ad66e71386bd2f0862f02810c7af142d861ed9f120f776736eb774e8"
+  },
+  {
+    "expert_name": "Chief QA Director Ege Plant",
+    "credentials": "QA Director",
+    "organization": "Independent QA Inspection Division",
+    "is_independent": true,
+    "regulatory_id": "QA-DIR-22910",
+    "public_key": "c353d3d920549fc4c3ca4c373d93567b200462aae2495cb154cbd3a139e78d62"
+  },
+  {
+    "expert_name": "SGS Chemical Compliance Labs",
+    "credentials": "REACH SVHC Chemical Compliance Officer",
+    "organization": "SGS Group Switzerland",
+    "is_independent": true,
+    "regulatory_id": "SGS-REACH-11029",
+    "public_key": "ad362fabc1af61bbb5a99e6fd6eb33913e1b04231f86be8490f76f1da1ed7181"
+  },
+  {
+    "expert_name": "NCC Group Industrial Security",
+    "credentials": "SCADA Network Auditor",
+    "organization": "NCC Group UK",
+    "is_independent": true,
+    "regulatory_id": "NCC-SCADA-00291",
+    "public_key": "d5ebe4090e6f76def350fdd7b2d956a85a9cc95a451d877c94121cf7c0807c7b"
+  },
+  {
+    "expert_name": "National Quality Institute",
+    "credentials": "Industrial Quality Inspector",
+    "organization": "T.C. Standardisation & Quality Institute",
+    "is_independent": true,
+    "regulatory_id": "NQI-IND-99382",
+    "public_key": "26e3c73cfdd361cbf8b1823d4199f72cfd6f6e264e8d72fbb1b190efba99b88c"
+  },
+  {
+    "expert_name": "Siemens Factory Automation Group",
+    "credentials": "Automation Lead",
+    "organization": "Siemens AG Factory Digitalisation Division",
+    "is_independent": true,
+    "regulatory_id": "SIEMENS-AUTO-88129",
+    "public_key": "02415f7b60b39aa96c1ce745a0a499445e4a488af43ac83f8f903485dba00c67"
+  },
+  {
+    "expert_name": "BSI Group Automotive Team",
+    "credentials": "IATF 16949 Lead Auditor",
+    "organization": "BSI Group Automotive Team",
+    "is_independent": true,
+    "regulatory_id": "BSI-IATF-77491",
+    "public_key": "4f94930903a106511d1df00f7feedb5e92979ddf5b1a59985f4c9d0f12fa6742"
+  },
+  {
+    "expert_name": "Fraunhofer Institute CPS",
+    "credentials": "Cyber-Physical Systems Architect",
+    "organization": "Fraunhofer-Gesellschaft Germany",
+    "is_independent": true,
+    "regulatory_id": "FRAUNHOFER-CPS-66291",
+    "public_key": "d03756cce9014b322ca89e17f09c12f8d455e97c6c873c0b37553e56e032a904"
+  },
+  {
+    "expert_name": "EPRI Telemetry Lab",
+    "credentials": "Smart Grid Telemetry Consultant",
+    "organization": "Electric Power Research Institute USA",
+    "is_independent": true,
+    "regulatory_id": "EPRI-GRID-55410",
+    "public_key": "cc54c646b8c12632b53a265bfa62cc66e37469f78e302bb6067a44f4968397da"
+  },
+  {
+    "expert_name": "Intertek Cybersecurity",
+    "credentials": "ISO 27001 ISMS Auditor",
+    "organization": "Intertek Group PLC",
+    "is_independent": true,
+    "regulatory_id": "INTERTEK-27001-44",
+    "public_key": "fb79c671a1b6b5eda836eb04f33f480ff24605b72f40ef0b08a204c58844f24e"
+  },
+  {
+    "expert_name": "AWWA Infrastructure Security",
+    "credentials": "Water SCADA Infrastructure Engineer",
+    "organization": "American Water Works Association",
+    "is_independent": true,
+    "regulatory_id": "AWWA-SCADA-33",
+    "public_key": "278eaef53c62b4d293ac057cb2a4c673bb30aaa44d12195973d60df10782976e"
+  },
+  {
+    "expert_name": "Steel Metallurgy Institute",
+    "credentials": "Metallurgical Process Expert",
+    "organization": "National Steel & Mining Labs",
+    "is_independent": true,
+    "regulatory_id": "MET-STEEL-22",
+    "public_key": "4c5037f4f70212aca4800e7f4906ba8a2047e9cc4e28c893a152fe1655ca1722"
+  },
+  {
+    "expert_name": "SGS Customs Services",
+    "credentials": "AEO Customs Compliance Auditor",
+    "organization": "SGS Global Trade Services",
+    "is_independent": true,
+    "regulatory_id": "SGS-AEO-11",
+    "public_key": "9b7f5a98970a597dcf67f719555cd6eb9c85d31748373b0bfa66344a3fe114ee"
+  },
+  {
+    "expert_name": "Ege Logistics QA Division",
+    "credentials": "Supply Chain Director",
+    "organization": "Ege Integrated Logistics Audit Panel",
+    "is_independent": true,
+    "regulatory_id": "EGE-LOG-00",
+    "public_key": "ba2cce2f8538cfa17840e41d3685c77ca4db30798e639719cf515c678bd4956f"
+  },
+  {
+    "expert_name": "Semi QA Laboratories",
+    "credentials": "Cleanroom Quality Director",
+    "organization": "Semiconductor Quality International",
+    "is_independent": true,
+    "regulatory_id": "SEMI-CLEAN-99",
+    "public_key": "a3b243f52bb52d1867f1b5db4a410c52113df76170f2d00c84f889ea8e73ff80"
+  },
+  {
+    "expert_name": "ASML Quality Systems Group",
+    "credentials": "SPC Engineering Lead",
+    "organization": "ASML Netherlands Compliance Dept",
+    "is_independent": true,
+    "regulatory_id": "ASML-SPC-88",
+    "public_key": "53f559fd94c6c2bc57631ffa14ed7a6ec9cc0d9ed9bc45b07225d85eafafaa9c"
+  },
+  {
+    "expert_name": "Data Protection Board",
+    "credentials": "GDPR Data Protection Officer",
+    "organization": "KiK-DPO European Data Board",
+    "is_independent": true,
+    "regulatory_id": "KIK-GDPR-77",
+    "public_key": "257752b5256805d19c70d1564283e68d15b197925055f9e906b319367b1a78e9"
+  },
+  {
+    "expert_name": "Securitas Industrial Division",
+    "credentials": "Physical Security Manager",
+    "organization": "Securitas Security Auditing Group",
+    "is_independent": true,
+    "regulatory_id": "SECURITAS-PHYS-66",
+    "public_key": "401e64b91d120418e5262ba66744d00a4de58f4a62816568a6046fdce516bdf4"
+  },
+  {
+    "expert_name": "Ege Integrated Production Auditor",
+    "credentials": "Ege Lead Plant Auditor",
+    "organization": "Independent Ege Facility Inspection Board",
+    "is_independent": true,
+    "regulatory_id": "EGE-AUD-55",
+    "public_key": "87f0bd4c41d894adf5d53ac5bfc66827bbee9befccb3903efae23695ae3dbd73"
+  },
+  {
+    "expert_name": "HACCP Compliance Council",
+    "credentials": "HACCP Compliance Director",
+    "organization": "World HACCP Certification Council",
+    "is_independent": true,
+    "regulatory_id": "HACCP-COUNCIL-44",
+    "public_key": "3a1f54b13771758d3bbc6a59e822e8ccd8773fa38fa7c239261b63fda79f5d2f"
+  }
+]
