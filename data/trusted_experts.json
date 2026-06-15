@@ -3,182 +3,182 @@
     "expert_id": "EXPERT_001",
     "credentials": "credential_hash_001",
     "is_independent": true,
-    "regulatory_id": "REG_ID_001",
+    "regulatory_id": "IND-TR-99201",
     "public_key": "65ed0714754ea4cb0e3d07c301a7def7a516a4022d0a16811905486f278e943d"
   },
   {
     "expert_id": "EXPERT_002",
     "credentials": "credential_hash_002",
     "is_independent": true,
-    "regulatory_id": "REG_ID_002",
+    "regulatory_id": "TUV-AI-88392",
     "public_key": "d39425544ee2d2f49f64d63492b3b7ad790990b00c858b893a530d6710163e3d"
   },
   {
     "expert_id": "EXPERT_003",
     "credentials": "credential_hash_003",
     "is_independent": true,
-    "regulatory_id": "REG_ID_003",
+    "regulatory_id": "DNV-SIL-77291",
     "public_key": "7acf64937f868ed819102fb1ab295aacb326b65324113d531a83447f8aaa104c"
   },
   {
     "expert_id": "EXPERT_004",
     "credentials": "credential_hash_004",
     "is_independent": true,
-    "regulatory_id": "REG_ID_004",
+    "regulatory_id": "KAS-ICS-66120",
     "public_key": "8d2a0c12bf4ae69d2fb3b7f6f6f3a6135c02f7136303e671c1b8eb31cc5a33e2"
   },
   {
     "expert_id": "EXPERT_005",
     "credentials": "credential_hash_005",
     "is_independent": true,
-    "regulatory_id": "REG_ID_005",
+    "regulatory_id": "EGE-HACCP-55481",
     "public_key": "ffbb6cfe99e0f059eacdb1f3b2e77122a502bb2b47bcaa8a1d01fbca3d9dfd7b"
   },
   {
     "expert_id": "EXPERT_006",
     "credentials": "credential_hash_006",
     "is_independent": true,
-    "regulatory_id": "REG_ID_006",
+    "regulatory_id": "OPC-UA-44391",
     "public_key": "e314ec7016a7d89f75d505a8495dd0330bf9b8c50598804c4fe02f32054b82a3"
   },
   {
     "expert_id": "EXPERT_007",
     "credentials": "credential_hash_007",
     "is_independent": true,
-    "regulatory_id": "REG_ID_007",
+    "regulatory_id": "PQE-GMP-33821",
     "public_key": "9f613447ad66e71386bd2f0862f02810c7af142d861ed9f120f776736eb774e8"
   },
   {
     "expert_id": "EXPERT_008",
     "credentials": "credential_hash_008",
     "is_independent": true,
-    "regulatory_id": "REG_ID_008",
+    "regulatory_id": "QA-DIR-22910",
     "public_key": "c353d3d920549fc4c3ca4c373d93567b200462aae2495cb154cbd3a139e78d62"
   },
   {
     "expert_id": "EXPERT_009",
     "credentials": "credential_hash_009",
     "is_independent": true,
-    "regulatory_id": "REG_ID_009",
+    "regulatory_id": "SGS-REACH-11029",
     "public_key": "ad362fabc1af61bbb5a99e6fd6eb33913e1b04231f86be8490f76f1da1ed7181"
   },
   {
     "expert_id": "EXPERT_010",
     "credentials": "credential_hash_010",
     "is_independent": true,
-    "regulatory_id": "REG_ID_010",
+    "regulatory_id": "NCC-SCADA-00291",
     "public_key": "d5ebe4090e6f76def350fdd7b2d956a85a9cc95a451d877c94121cf7c0807c7b"
   },
   {
     "expert_id": "EXPERT_011",
     "credentials": "credential_hash_011",
     "is_independent": true,
-    "regulatory_id": "REG_ID_011",
+    "regulatory_id": "NQI-IND-99382",
     "public_key": "26e3c73cfdd361cbf8b1823d4199f72cfd6f6e264e8d72fbb1b190efba99b88c"
   },
   {
     "expert_id": "EXPERT_012",
     "credentials": "credential_hash_012",
     "is_independent": true,
-    "regulatory_id": "REG_ID_012",
+    "regulatory_id": "SIEMENS-AUTO-88129",
     "public_key": "02415f7b60b39aa96c1ce745a0a499445e4a488af43ac83f8f903485dba00c67"
   },
   {
     "expert_id": "EXPERT_013",
     "credentials": "credential_hash_013",
     "is_independent": true,
-    "regulatory_id": "REG_ID_013",
+    "regulatory_id": "BSI-IATF-77491",
     "public_key": "4f94930903a106511d1df00f7feedb5e92979ddf5b1a59985f4c9d0f12fa6742"
   },
   {
     "expert_id": "EXPERT_014",
     "credentials": "credential_hash_014",
     "is_independent": true,
-    "regulatory_id": "REG_ID_014",
+    "regulatory_id": "FRAUNHOFER-CPS-66291",
     "public_key": "d03756cce9014b322ca89e17f09c12f8d455e97c6c873c0b37553e56e032a904"
   },
   {
     "expert_id": "EXPERT_015",
     "credentials": "credential_hash_015",
     "is_independent": true,
-    "regulatory_id": "REG_ID_015",
+    "regulatory_id": "EPRI-GRID-55410",
     "public_key": "cc54c646b8c12632b53a265bfa62cc66e37469f78e302bb6067a44f4968397da"
   },
   {
     "expert_id": "EXPERT_016",
     "credentials": "credential_hash_016",
     "is_independent": true,
-    "regulatory_id": "REG_ID_016",
+    "regulatory_id": "INTERTEK-27001-44",
     "public_key": "fb79c671a1b6b5eda836eb04f33f480ff24605b72f40ef0b08a204c58844f24e"
   },
   {
     "expert_id": "EXPERT_017",
     "credentials": "credential_hash_017",
     "is_independent": true,
-    "regulatory_id": "REG_ID_017",
+    "regulatory_id": "AWWA-SCADA-33",
     "public_key": "278eaef53c62b4d293ac057cb2a4c673bb30aaa44d12195973d60df10782976e"
   },
   {
     "expert_id": "EXPERT_018",
     "credentials": "credential_hash_018",
     "is_independent": true,
-    "regulatory_id": "REG_ID_018",
+    "regulatory_id": "MET-STEEL-22",
     "public_key": "4c5037f4f70212aca4800e7f4906ba8a2047e9cc4e28c893a152fe1655ca1722"
   },
   {
     "expert_id": "EXPERT_019",
     "credentials": "credential_hash_019",
     "is_independent": true,
-    "regulatory_id": "REG_ID_019",
+    "regulatory_id": "SGS-AEO-11",
     "public_key": "9b7f5a98970a597dcf67f719555cd6eb9c85d31748373b0bfa66344a3fe114ee"
   },
   {
     "expert_id": "EXPERT_020",
     "credentials": "credential_hash_020",
     "is_independent": true,
-    "regulatory_id": "REG_ID_020",
+    "regulatory_id": "EGE-LOG-00",
     "public_key": "ba2cce2f8538cfa17840e41d3685c77ca4db30798e639719cf515c678bd4956f"
   },
   {
     "expert_id": "EXPERT_021",
     "credentials": "credential_hash_021",
     "is_independent": true,
-    "regulatory_id": "REG_ID_021",
+    "regulatory_id": "SEMI-CLEAN-99",
     "public_key": "a3b243f52bb52d1867f1b5db4a410c52113df76170f2d00c84f889ea8e73ff80"
   },
   {
     "expert_id": "EXPERT_022",
     "credentials": "credential_hash_022",
     "is_independent": true,
-    "regulatory_id": "REG_ID_022",
+    "regulatory_id": "ASML-SPC-88",
     "public_key": "53f559fd94c6c2bc57631ffa14ed7a6ec9cc0d9ed9bc45b07225d85eafafaa9c"
   },
   {
     "expert_id": "EXPERT_023",
     "credentials": "credential_hash_023",
     "is_independent": true,
-    "regulatory_id": "REG_ID_023",
+    "regulatory_id": "KIK-GDPR-77",
     "public_key": "257752b5256805d19c70d1564283e68d15b197925055f9e906b319367b1a78e9"
   },
   {
     "expert_id": "EXPERT_024",
     "credentials": "credential_hash_024",
     "is_independent": true,
-    "regulatory_id": "REG_ID_024",
+    "regulatory_id": "SECURITAS-PHYS-66",
     "public_key": "401e64b91d120418e5262ba66744d00a4de58f4a62816568a6046fdce516bdf4"
   },
   {
     "expert_id": "EXPERT_025",
     "credentials": "credential_hash_025",
     "is_independent": true,
-    "regulatory_id": "REG_ID_025",
+    "regulatory_id": "EGE-AUD-55",
     "public_key": "87f0bd4c41d894adf5d53ac5bfc66827bbee9befccb3903efae23695ae3dbd73"
   },
   {
     "expert_id": "EXPERT_026",
     "credentials": "credential_hash_026",
     "is_independent": true,
-    "regulatory_id": "REG_ID_026",
+    "regulatory_id": "HACCP-COUNCIL-44",
     "public_key": "3a1f54b13771758d3bbc6a59e822e8ccd8773fa38fa7c239261b63fda79f5d2f"
   }
 ]

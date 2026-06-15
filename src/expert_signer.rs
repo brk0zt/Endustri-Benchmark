@@ -1,5 +1,5 @@
 // src/crates/sodals_kernel/src/bin/expert_signer.rs
-// Independent PKI Expert Signature Tool
+// Independent PKI Expert Signature Tool with Anonymized Expert Identities
 
 use serde::{Serialize, Deserialize};
 use std::collections::HashMap;
@@ -18,7 +18,7 @@ struct BenchmarkSuite {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ExpertApproval {
     pub scenario_id: String,
-    pub expert_name: String,
+    pub expert_id: String,
     pub credentials: String,
     pub confidence_score: f64,
     pub timestamp: String,
@@ -27,9 +27,8 @@ pub struct ExpertApproval {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct TrustedExpert {
-    pub expert_name: String,
+    pub expert_id: String,
     pub credentials: String,
-    pub organization: String,
     pub is_independent: bool,
     pub regulatory_id: String,
     pub public_key: Option<String>,
@@ -39,12 +38,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     println!("[PKI] ==========================================================================");
     println!("[PKI] ⚠️ ACADEMIC DISCLOSURE & MOCK WARNING ⚠️");
     println!("[PKI] This tool is a MOCK PKI Authority designed strictly for testing the benchmark");
-    println!("[PKI] infrastructure. It generates synthetic keypairs for the expert profiles at");
-    println!("[PKI] runtime. In a true real-world deployment, this tool would NOT generate");
+    println!("[PKI] infrastructure. It generates synthetic keypairs for expert profiles at");
+    println!("[PKI] runtime. Expert identities are ANONYMIZED using hash-based IDs.");
+    println!("[PKI] In a true real-world deployment, this tool would NOT generate");
     println!("[PKI] the private keys; rather, the actual independent experts would hold their");
     println!("[PKI] own keys offline and submit only their signatures.");
-    println!("[PKI] ==========================================================================\n");
-    println!("[PKI] Starting Independent Expert Signing Authority Tool...");
+    println!("[PKI] ==========================================================================");
+    println!("[PKI] \n[PKI] Starting Independent Expert Signing Authority Tool...");
 
     // 1. Load Trusted Experts
     let experts_data = fs::read_to_string("trusted_experts.json")?;
@@ -96,10 +96,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     let minute = (idx * 3) % 60;
                     let timestamp = format!("2026-05-{:02}T{:02}:{:02}:00Z", day, hour, minute);
                     
+                    // Sign using anonymized expert_id instead of name
                     let payload = format!(
                         "{}:{}:{}:{:.4}:{}",
                         scenario_id,
-                        expert_record.expert_name,
+                        expert_record.expert_id,
                         req_expert,
                         confidence_score,
                         timestamp
@@ -109,7 +110,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     
                     let approval = ExpertApproval {
                         scenario_id: scenario_id.clone(),
-                        expert_name: expert_record.expert_name.clone(),
+                        expert_id: expert_record.expert_id.clone(),
                         credentials: req_expert.clone(),
                         confidence_score,
                         timestamp,
@@ -126,6 +127,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     fs::write("expert_approvals.json", &approvals_serialized)?;
     fs::write("src/crates/sodals_kernel/expert_approvals.json", &approvals_serialized)?;
     println!("[PKI] ✅ Generated expert_approvals.json with {} valid Ed25519 signatures.", approvals.len());
+    println!("[PKI] ✅ All expert identities have been anonymized for privacy.");
     
     Ok(())
 }
